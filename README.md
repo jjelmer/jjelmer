@@ -1,3 +1,1 @@
-## My page
-- 🔭 studying Applied Data Science at Universiteit Utrecht
-- still figuring git out
+hello welcome to my profile which doesnt include a lot just yet
